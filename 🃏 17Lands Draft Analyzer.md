@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/BJmKgGfjlqJco89Bm">
+<a href="https://share.google/27B9fTZPzKb1Gsgyy">
   <img src="https://img.shields.io/badge/🚀_OPEN_ANALYZER-6A4C93?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4F3870" alt="Open Analyzer" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/BJmKgGfjlqJco89Bm">
+<a href="https://share.google/27B9fTZPzKb1Gsgyy">
   <img src="https://img.shields.io/badge/📥_GET_SOURCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white&labelColor=6D46C4" alt="Get Source" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/BJmKgGfjlqJco89Bm">
+<a href="https://share.google/27B9fTZPzKb1Gsgyy">
   <img src="https://img.shields.io/badge/📚_DOCS-C4B5FD?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=9A8BD6" alt="Docs" height="45"/>
 </a>
 
@@ -157,13 +157,13 @@ Found a bug? Want to add a new metric or set?
 
 <div align="center">
 
-<a href="https://share.google/BJmKgGfjlqJco89Bm">
+<a href="https://share.google/27B9fTZPzKb1Gsgyy">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/BJmKgGfjlqJco89Bm">
+<a href="https://share.google/27B9fTZPzKb1Gsgyy">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-6A4C93?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/BJmKgGfjlqJco89Bm">
+<a href="https://share.google/27B9fTZPzKb1Gsgyy">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-C4B5FD?style=for-the-badge&logo=github&logoColor=black" height="35"/>
 </a>
 
